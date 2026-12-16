@@ -1,0 +1,8 @@
+{
+  "name": "Azbuka — Belajar Bahasa Rusia",
+  "description": "Platform interaktif belajar bahasa Rusia dari pengenalan 33 huruf Kiril, cara baca, menulis cetak dan sambung, hingga tata bahasa dan bacaan mahir.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
